@@ -1,0 +1,24 @@
+{
+  "name": "scoop-and-sculpt",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "homepage": "https://adhiraj-chatterjee.github.io/scoop-and-sculpt/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "lucide-react": "1.7.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.27",
+    "postcss": "8.5.32",
+    "tailwindcss": "3.4.19",
+    "vite": "8.0.3"
+  }
+}
